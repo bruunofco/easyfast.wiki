@@ -15,7 +15,7 @@ url => cliente/index, action => index, request => GET, restful => true
 url => cliente/editar/:id, action => editar, request => GET
 
 [Produtos]
-url => produtos/index, action => index, request => GET, default => true
+url => produtos/index, action => index, request => GET
 url => produtos/editar/:id, action => editar, request => PUT
 url => produtos/inserir, action => editar, request => POST
 ```
@@ -27,3 +27,5 @@ Lista de Parâmetros:
 - ``action*``: É método que vai ser executado quando está rota for ativa.
 - ``httpStatus``: É o status que vai ser enviado na resposta da requisição. Obs: não se aplica para requisições restful.
 - ``restful``: Indica se é uma rota restful, na ausência é tratado como ``false``. 
+
+Os parâmetros com * são obrigatórios.

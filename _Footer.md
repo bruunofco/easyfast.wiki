@@ -1,3 +1,3 @@
-EasyFast PHP Framework - 2015.
+EasyFast PHP Framework
 
 Bruno Oliveira | <bruno@salluzweb.com.br>

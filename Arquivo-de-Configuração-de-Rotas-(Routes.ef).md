@@ -22,7 +22,7 @@ url => produtos/inserir, action => editar, request => POST
 
 Lista de Parâmetros:
 
-- ``url*``: Url que será usada na rota, ex: http://easyfast.com/urlrota/urlparams
+- ``url*``: Url que será usada na rota, ex: http://easyfast.com/urlrota/urlparams. Para utilizar parâmetros em suas rotas use dois pontos seguidos do nome do parâmetro, ex: ``produtos/editar/:id``
 - ``name``: Nome da rota, isso facilita para tratar suas rotas. Facilita tanto na didática quanto na busca de uma rota.
 - ``action*``: É método que vai ser executado quando está rota for ativa.
 - ``httpStatus``: É o status que vai ser enviado na resposta da requisição. Obs: não se aplica para requisições restful.
